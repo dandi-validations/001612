@@ -1,0 +1,93 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-16 02:43:46,664 [    INFO] Validating 61 files
+2026-12-16 02:43:56,664 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:43:56,702 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:43:57,066 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:43:57,439 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:43:57,841 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:43:57,887 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:43:57,972 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:43:57,996 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:43:58,526 [    INFO] [1/61] sub-496912/sub-496912_ses-4_ophys.nwb: 4 issues
+2026-12-16 02:43:58,614 [    INFO] [2/61] sub-464728/sub-464728_ses-1_ophys.nwb: 4 issues
+2026-12-16 02:43:59,911 [    INFO] [3/61] sub-496912/sub-496912_ses-1_ophys.nwb: 4 issues
+2026-12-16 02:44:00,054 [    INFO] [4/61] sub-490663/sub-490663_ses-3_ophys.nwb: 4 issues
+2026-12-16 02:44:00,105 [    INFO] [5/61] sub-496912/sub-496912_ses-2_ophys.nwb: 4 issues
+2026-12-16 02:44:00,191 [    INFO] [6/61] sub-490663/sub-490663_ses-2_ophys.nwb: 4 issues
+2026-12-16 02:44:00,314 [    INFO] [7/61] sub-496912/sub-496912_ses-3_ophys.nwb: 12 issues
+2026-12-16 02:44:01,357 [    INFO] [8/61] sub-490663/sub-490663_ses-4_ophys.nwb: 4 issues
+2026-12-16 02:44:03,951 [    INFO] [9/61] sub-463195/sub-463195_ses-2_ophys.nwb: 4 issues
+2026-12-16 02:44:04,448 [    INFO] [10/61] sub-463195/sub-463195_ses-3_ophys.nwb: 4 issues
+2026-12-16 02:44:04,821 [    INFO] [11/61] sub-462451/sub-462451_ses-1_ophys.nwb: 4 issues
+2026-12-16 02:44:05,743 [    INFO] [12/61] sub-496552/sub-496552_ses-3_ophys.nwb: 4 issues
+2026-12-16 02:44:06,281 [    INFO] [13/61] sub-496552/sub-496552_ses-2_ophys.nwb: 4 issues
+2026-12-16 02:44:06,594 [    INFO] [14/61] sub-496552/sub-496552_ses-1_ophys.nwb: 4 issues
+2026-12-16 02:44:06,755 [    INFO] [15/61] sub-463195/sub-463195_ses-1_ophys.nwb: 4 issues
+2026-12-16 02:44:09,163 [    INFO] [16/61] sub-462455/sub-462455_ses-2_ophys.nwb: 4 issues
+2026-12-16 02:44:09,628 [    INFO] [17/61] sub-490663/sub-490663_ses-1_ophys.nwb: 4 issues
+2026-12-16 02:44:14,634 [    INFO] [18/61] sub-462455/sub-462455_ses-1_ophys.nwb: 4 issues
+2026-12-16 02:44:14,686 [    INFO] [19/61] sub-462455/sub-462455_ses-3_ophys.nwb: 4 issues
+2026-12-16 02:44:15,559 [    INFO] [20/61] sub-496916/sub-496916_ses-3_ophys.nwb: 4 issues
+2026-12-16 02:44:15,591 [    INFO] [21/61] sub-496916/sub-496916_ses-5_ophys.nwb: 12 issues
+2026-12-16 02:44:15,599 [    INFO] [22/61] sub-496916/sub-496916_ses-2_ophys.nwb: 4 issues
+2026-12-16 02:44:15,701 [    INFO] [23/61] sub-496916/sub-496916_ses-6_ophys.nwb: 4 issues
+2026-12-16 02:44:15,967 [    INFO] [24/61] sub-496916/sub-496916_ses-4_ophys.nwb: 4 issues
+2026-12-16 02:44:16,391 [    INFO] [25/61] sub-496916/sub-496916_ses-1_ophys.nwb: 4 issues
+2026-12-16 02:44:20,342 [    INFO] [26/61] sub-463192/sub-463192_ses-1_ophys.nwb: 4 issues
+2026-12-16 02:44:20,383 [    INFO] [27/61] sub-463192/sub-463192_ses-2_ophys.nwb: 4 issues
+2026-12-16 02:44:20,599 [    INFO] [28/61] sub-463192/sub-463192_ses-3_ophys.nwb: 4 issues
+2026-12-16 02:44:21,423 [    INFO] [29/61] sub-492791/sub-492791_ses-2_ophys.nwb: 4 issues
+2026-12-16 02:44:22,553 [    INFO] [30/61] sub-492791/sub-492791_ses-1_ophys.nwb: 4 issues
+2026-12-16 02:44:22,727 [    INFO] [31/61] sub-492791/sub-492791_ses-4_ophys.nwb: 4 issues
+2026-12-16 02:44:22,862 [    INFO] [32/61] sub-492791/sub-492791_ses-3_ophys.nwb: 4 issues
+2026-12-16 02:44:23,175 [    INFO] [33/61] sub-491362/sub-491362_ses-1_ophys.nwb: 4 issues
+2026-12-16 02:44:25,925 [    INFO] [34/61] sub-480483/sub-480483_ses-3_ophys.nwb: 4 issues
+2026-12-16 02:44:26,021 [    INFO] [35/61] sub-491362/sub-491362_ses-2_ophys.nwb: 4 issues
+2026-12-16 02:44:26,803 [    INFO] [36/61] sub-480483/sub-480483_ses-2_ophys.nwb: 4 issues
+2026-12-16 02:44:26,917 [    INFO] [37/61] sub-480483/sub-480483_ses-7_ophys.nwb: 4 issues
+2026-12-16 02:44:27,956 [    INFO] [38/61] sub-480483/sub-480483_ses-1_ophys.nwb: 4 issues
+2026-12-16 02:44:28,095 [    INFO] [39/61] sub-480483/sub-480483_ses-4_ophys.nwb: 4 issues
+2026-12-16 02:44:28,334 [    INFO] [40/61] sub-480483/sub-480483_ses-6_ophys.nwb: 4 issues
+2026-12-16 02:44:28,583 [    INFO] [41/61] sub-480483/sub-480483_ses-5_ophys.nwb: 4 issues
+2026-12-16 02:44:31,875 [    INFO] [42/61] sub-486673/sub-486673_ses-1_ophys.nwb: 4 issues
+2026-12-16 02:44:31,963 [    INFO] [43/61] sub-486673/sub-486673_ses-2_ophys.nwb: 4 issues
+2026-12-16 02:44:31,976 [    INFO] [44/61] sub-486673/sub-486673_ses-4_ophys.nwb: 4 issues
+2026-12-16 02:44:32,432 [    INFO] [45/61] sub-486673/sub-486673_ses-3_ophys.nwb: 4 issues
+2026-12-16 02:44:33,177 [    INFO] [46/61] sub-462458/sub-462458_ses-10_ophys.nwb: 4 issues
+2026-12-16 02:44:33,305 [    INFO] [47/61] sub-486673/sub-486673_ses-5_ophys.nwb: 4 issues
+2026-12-16 02:44:33,377 [    INFO] [48/61] sub-462458/sub-462458_ses-5_ophys.nwb: 4 issues
+2026-12-16 02:44:33,524 [    INFO] [49/61] sub-462458/sub-462458_ses-12_ophys.nwb: 4 issues
+2026-12-16 02:44:37,080 [    INFO] [50/61] sub-462458/sub-462458_ses-4_ophys.nwb: 4 issues
+2026-12-16 02:44:37,226 [    INFO] [51/61] sub-462458/sub-462458_ses-6_ophys.nwb: 4 issues
+2026-12-16 02:44:37,620 [    INFO] [52/61] sub-462458/sub-462458_ses-8_ophys.nwb: 4 issues
+2026-12-16 02:44:38,113 [    INFO] [53/61] sub-462458/sub-462458_ses-7_ophys.nwb: 4 issues
+2026-12-16 02:44:38,383 [    INFO] [54/61] sub-462458/sub-462458_ses-9_ophys.nwb: 4 issues
+2026-12-16 02:44:38,603 [    INFO] [55/61] sub-462458/sub-462458_ses-11_ophys.nwb: 4 issues
+2026-12-16 02:44:38,864 [    INFO] [56/61] sub-486668/sub-486668_ses-3_ophys.nwb: 4 issues
+2026-12-16 02:44:39,213 [    INFO] [57/61] sub-486668/sub-486668_ses-5_ophys.nwb: 4 issues
+2026-12-16 02:44:42,504 [    INFO] [58/61] sub-486668/sub-486668_ses-2_ophys.nwb: 4 issues
+2026-12-16 02:44:43,035 [    INFO] [59/61] sub-486668/sub-486668_ses-1_ophys.nwb: 4 issues
+2026-12-16 02:44:43,128 [    INFO] [60/61] sub-486668/sub-486668_ses-4_ophys.nwb: 4 issues
+2026-12-16 02:44:43,283 [    INFO] [61/61] sub-486668/sub-486668_ses-6_ophys.nwb: 4 issues
+2026-12-16 02:44:44,690 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 321
+By severity:
+  WARNING: 260
+  INFO: 61
+By validator:
+  nwbinspector: 260
+  dandi: 61
+By standard:
+  N/A: 260
+  DANDI-LAYOUT: 61
+2026-12-16 02:44:44,691 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.43.45Z-3833.log
+2026-12-16 02:44:45,346 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.44.45Z-18695.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
